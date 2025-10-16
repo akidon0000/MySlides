@@ -22,7 +22,6 @@ struct SlideConfiguration {
         DenaEventContentsSlide(isActive: false, isAnimatable: false)
         CenterSlide("0 → 100 が 浮き上がるような \n アニメーション になる😭")
         FailMethodSlide()
-//        KoshimizuSanSlide()
         WhatsAnimatableSlide()
         SuccessMethodSlide()
         CenterSlide("上手くいった👏")
