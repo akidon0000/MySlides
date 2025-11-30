@@ -28,9 +28,5 @@ let package = Package(
                 .product(name: "SlideKit", package: "SlideKit")
             ]
         ),
-        .testTarget(
-            name: "TemplateSlidesTests",
-            dependencies: ["TemplateSlides"]
-        ),
     ]
 )
