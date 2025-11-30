@@ -1,7 +1,0 @@
-# pack-refs with: peeled fully-peeled sorted 
-76a4c1c0fc4132c48ec564a4a28fd96ae9e60d6e refs/heads/main
-2930037d6980ba38d53de4aea4b9ac00ee719093 refs/heads/swift6.2
-2930037d6980ba38d53de4aea4b9ac00ee719093 refs/pull/1/head
-ae7c50528e38a5c323fbad27ff598c1c9bc323fb refs/pull/1/merge
-cd434dfb2e4e8910fafdd78ebbc5839e831e8649 refs/tags/0.0.1
-66fea7139f8e27cc2ac7c42fa9a5167c59685e16 refs/tags/0.0.2
