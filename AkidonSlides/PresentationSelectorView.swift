@@ -17,7 +17,7 @@ enum PresentationType: String, CaseIterable, Identifiable {
     var title: String { rawValue }
 
     @MainActor
-    var slideConfiguration: (size: SlideSize, controller: SlideIndexController) {
+    var slideConfiguration: (size: CGSize, controller: SlideIndexController) {
         switch self {
         case .animatable:
             let config = AnimatableSlideConfiguration()

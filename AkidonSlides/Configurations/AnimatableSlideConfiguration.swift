@@ -13,7 +13,7 @@ struct AnimatableSlideConfiguration {
 
     let title = "Animatableって何者？アニメーションの落とし穴"
 
-    let size = SlideSize.standard16_9
+    let size: CGSize = SlideSize.standard16_9
 
     let slideIndexController = SlideIndexController {
         TitleSlide()
