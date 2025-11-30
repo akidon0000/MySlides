@@ -15,7 +15,8 @@ struct ShapeSuccessSlide: View {
     var body: some View {
         HStack {
             Spacer()
-            Code(code, fontSize: 22)
+            Code(code)
+                .font(.system(size: 22))
                 .padding()
                 .border(.black, width: 1)
             Spacer()

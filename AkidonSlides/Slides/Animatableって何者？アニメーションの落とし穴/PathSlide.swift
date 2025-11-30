@@ -15,7 +15,8 @@ struct PathSlide: View {
     var body: some View {
         HStack {
             Spacer()
-            Code(code, fontSize: 28)
+            Code(code)
+                .font(.system(size: 28))
                 .padding()
                 .border(.black, width: 1)
             Spacer()
