@@ -29,7 +29,7 @@ public struct SelfIntroSlide: View {
                     .frame(maxWidth: 300)
                 
                 VStack {
-                    Image("akidon0000")
+                    Image("akidon0000", bundle: .module)
                         .resizable()
                         .frame(width: 400, height: 400)
                         .clipShape(Circle())
@@ -40,7 +40,7 @@ public struct SelfIntroSlide: View {
                         )
                         .padding(10)
 
-                    Image("bouldering")
+                    Image("bouldering", bundle: .module)
                         .resizable()
                         .scaledToFit()
                         .padding(10)

@@ -23,13 +23,13 @@ public struct DenaEventSlide: View {
                 .fontWeight(.bold)
 
             HStack(spacing: 100) {
-                Image("dena")
+                Image("dena", bundle: .module)
                     .resizable()
                     .scaledToFit()
                     .frame(maxHeight: 400)
                 VStack {
                     Spacer()
-                    Image("koshimizu-san")
+                    Image("koshimizu-san", bundle: .module)
                     Text("with Koshimizu-san")
                         .font(.system(size: 50))
                         .fontWeight(.bold)

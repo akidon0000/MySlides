@@ -24,7 +24,7 @@ public struct KoshimizuSanSlide: View {
                         .transition(.scale.combined(with: .opacity))
                 }
 
-                Image("koshimizu-san")
+                Image("koshimizu-san", bundle: .module)
                     .resizable()
                     .scaledToFit()
                     .frame(height: 400)

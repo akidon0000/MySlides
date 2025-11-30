@@ -20,7 +20,7 @@ public struct TitleSlide: View {
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
         .overlay {
             HStack(alignment: .center) {
-                Image("akidon0000")
+                Image("akidon0000", bundle: .module)
                     .resizable()
                     .frame(width: 150, height: 150)
                     .clipShape(Circle())
