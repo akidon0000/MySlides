@@ -20,7 +20,7 @@ enum PresentationType: String, CaseIterable, Identifiable {
     var slideConfiguration: (size: CGSize, controller: SlideIndexController) {
         switch self {
         case .animatable:
-            let config = AnimatableSlideConfiguration()
+            let config = Configuration_250521_Animatable()
             return (config.size, config.slideIndexController)
         case .swiftData:
             let config = SwiftDataSlideConfiguration()

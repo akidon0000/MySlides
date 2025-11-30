@@ -1,15 +1,15 @@
 //
-//  AnimatableSlideConfiguration.swift
+//  250521_AnimatableConfiguration.swift
 //  AkidonSlides
 //
-//  Animatableって何者？アニメーションの落とし穴
+//  250521_animatable (Animatableって何者？アニメーションの落とし穴)
 //
 
 import SwiftUI
 import SlideKit
 
 @MainActor
-struct AnimatableSlideConfiguration {
+struct Configuration_250521_Animatable {
 
     let title = "Animatableって何者？アニメーションの落とし穴"
 
