@@ -3,8 +3,8 @@ packages:
   SlideKit:
     url: https://github.com/mtj0928/SlideKit
     from: 0.4.0
-  No1Animatable:
-    path: Packages/No_1_animatable
+  WhatIsAnimatable:
+    path: Slides/WhatIsAnimatable
 targets:
   AkidonSlides:
     type: application
@@ -19,5 +19,5 @@ targets:
     sources: [AkidonSlides]
     dependencies:
       - package: SlideKit
-      - package: No1Animatable
-        product: No1AnimatableSlides
+      - package: WhatIsAnimatable
+        product: WhatIsAnimatableSlides
