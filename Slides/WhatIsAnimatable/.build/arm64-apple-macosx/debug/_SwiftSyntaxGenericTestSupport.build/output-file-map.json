@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/_SwiftSyntaxGenericTestSupport.build/master.swiftdeps"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/checkouts/swift-syntax/Sources/_SwiftSyntaxGenericTestSupport/AssertEqualWithDiff.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/_SwiftSyntaxGenericTestSupport.build/AssertEqualWithDiff.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/_SwiftSyntaxGenericTestSupport.build/AssertEqualWithDiff.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/_SwiftSyntaxGenericTestSupport.build/AssertEqualWithDiff~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/_SwiftSyntaxGenericTestSupport.build/AssertEqualWithDiff.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/_SwiftSyntaxGenericTestSupport.build/AssertEqualWithDiff.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/checkouts/swift-syntax/Sources/_SwiftSyntaxGenericTestSupport/String+TrimmingTrailingWhitespace.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/_SwiftSyntaxGenericTestSupport.build/String+TrimmingTrailingWhitespace.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/_SwiftSyntaxGenericTestSupport.build/String+TrimmingTrailingWhitespace.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/_SwiftSyntaxGenericTestSupport.build/String+TrimmingTrailingWhitespace~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/_SwiftSyntaxGenericTestSupport.build/String+TrimmingTrailingWhitespace.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/_SwiftSyntaxGenericTestSupport.build/String+TrimmingTrailingWhitespace.dia"
+  }
+}

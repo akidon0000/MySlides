@@ -1,0 +1,103 @@
+{
+  "": {
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/master.swiftdeps"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/DenaEventContentsSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/DenaEventContentsSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/DenaEventContentsSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/DenaEventContentsSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/DenaEventContentsSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/DenaEventContentsSlide.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/DenaEventSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/DenaEventSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/DenaEventSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/DenaEventSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/DenaEventSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/DenaEventSlide.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/FailMethodSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/FailMethodSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/FailMethodSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/FailMethodSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/FailMethodSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/FailMethodSlide.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/GeocentrismSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/GeocentrismSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/GeocentrismSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/GeocentrismSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/GeocentrismSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/GeocentrismSlide.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/KoshimizuSanSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/KoshimizuSanSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/KoshimizuSanSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/KoshimizuSanSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/KoshimizuSanSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/KoshimizuSanSlide.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/LastSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/LastSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/LastSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/LastSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/LastSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/LastSlide.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/PathSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/PathSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/PathSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/PathSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/PathSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/PathSlide.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/SelfIntroSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/SelfIntroSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/SelfIntroSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/SelfIntroSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/SelfIntroSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/SelfIntroSlide.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/ShapeSuccessSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/ShapeSuccessSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/ShapeSuccessSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/ShapeSuccessSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/ShapeSuccessSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/ShapeSuccessSlide.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/SuccessMethodSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/SuccessMethodSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/SuccessMethodSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/SuccessMethodSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/SuccessMethodSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/SuccessMethodSlide.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/TitleSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/TitleSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/TitleSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/TitleSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/TitleSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/TitleSlide.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/WhatsAnimatableSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhatsAnimatableSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhatsAnimatableSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhatsAnimatableSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhatsAnimatableSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhatsAnimatableSlide.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/WhatsShapeSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhatsShapeSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhatsShapeSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhatsShapeSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhatsShapeSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhatsShapeSlide.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/Sources/No1AnimatableSlides/WhyDontMoveSlide.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhyDontMoveSlide.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhyDontMoveSlide.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhyDontMoveSlide~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhyDontMoveSlide.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/No1AnimatableSlides.build/WhyDontMoveSlide.dia"
+  }
+}

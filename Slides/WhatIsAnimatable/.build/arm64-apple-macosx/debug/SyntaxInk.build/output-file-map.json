@@ -1,0 +1,40 @@
+{
+  "": {
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/master.swiftdeps"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/checkouts/SyntaxInk/Sources/SyntaxInk/AttributedString+Platform.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/AttributedString+Platform.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/AttributedString+Platform.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/AttributedString+Platform~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/AttributedString+Platform.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/AttributedString+Platform.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/checkouts/SyntaxInk/Sources/SyntaxInk/Grammar.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/Grammar.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/Grammar.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/Grammar~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/Grammar.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/Grammar.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/checkouts/SyntaxInk/Sources/SyntaxInk/SyntaxHighlighter.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/SyntaxHighlighter.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/SyntaxHighlighter.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/SyntaxHighlighter~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/SyntaxHighlighter.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/SyntaxHighlighter.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/checkouts/SyntaxInk/Sources/SyntaxInk/SyntaxStyle.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/SyntaxStyle.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/SyntaxStyle.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/SyntaxStyle~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/SyntaxStyle.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/SyntaxStyle.dia"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/checkouts/SyntaxInk/Sources/SyntaxInk/Theme.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/Theme.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/Theme.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/Theme~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/Theme.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SyntaxInk.build/Theme.dia"
+  }
+}

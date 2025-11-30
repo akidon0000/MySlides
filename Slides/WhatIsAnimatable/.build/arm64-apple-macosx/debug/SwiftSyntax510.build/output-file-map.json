@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SwiftSyntax510.build/master.swiftdeps"
+  },
+  "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/checkouts/swift-syntax/Sources/VersionMarkerModules/SwiftSyntax510/Empty.swift": {
+    "dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SwiftSyntax510.build/Empty.d",
+    "object": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SwiftSyntax510.build/Empty.swift.o",
+    "swiftmodule": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SwiftSyntax510.build/Empty~partial.swiftmodule",
+    "swift-dependencies": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SwiftSyntax510.build/Empty.swiftdeps",
+    "diagnostics": "/Users/akihiro.matsuyama/ghq/gitsub.com/akidon0000/AkidonSlides/Packages/No_1_animatable/.build/arm64-apple-macosx/debug/SwiftSyntax510.build/Empty.dia"
+  }
+}
