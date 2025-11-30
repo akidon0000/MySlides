@@ -16,7 +16,7 @@ struct SwiftDataSlideConfiguration {
     let size: CGSize = SlideSize.standard16_9
 
     let slideIndexController = SlideIndexController {
-        TitleSlide2()
+//        TitleSlide2()
         // TODO: Add more slides
     }
 }
