@@ -10,22 +10,38 @@ import SlideKit
 import WhatIsAnimatableSlides
 
 enum SlideType: String, CaseIterable, Identifiable {
-    case whatIsAnimatable = "Animatableって何者？アニメーションの落とし穴"
-    case swiftData = "SwiftDataを使って10万件のデータを読み書きする"
+    case whatIsAnimatable
+    case swiftData
 
     var id: String { rawValue }
 
-    var title: String { rawValue }
+    @MainActor
+    var configuration: any SlideConfiguration {
+        switch self {
+        case .whatIsAnimatable:
+            return WhatIsAnimatableConfiguration()
+        case .swiftData:
+            return WhatIsAnimatableConfiguration() // TODO: SwiftData用のconfigurationを作成
+        }
+    }
+
+    @MainActor
+    var title: String {
+        configuration.title
+    }
+
+    @MainActor
+    var subtitle: String {
+        configuration.subtitle
+    }
+
+    @MainActor
+    var date: String {
+        configuration.date
+    }
 
     @MainActor
     var slideConfiguration: (size: CGSize, controller: SlideIndexController) {
-        switch self {
-        case .whatIsAnimatable:
-            let config = WhatIsAnimatableConfiguration()
-            return (config.size, config.slideIndexController)
-        case .swiftData:
-            let config = WhatIsAnimatableConfiguration()
-            return (config.size, config.slideIndexController)
-        }
+        (configuration.size, configuration.slideIndexController)
     }
 }

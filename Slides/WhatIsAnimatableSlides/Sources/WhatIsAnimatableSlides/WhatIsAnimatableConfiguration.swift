@@ -9,8 +9,20 @@ import SwiftUI
 import SlideKit
 import TemplateSlides
 
+// スライド設定のプロトコル
 @MainActor
-public struct WhatIsAnimatableConfiguration {
+public protocol SlideConfiguration {
+    var title: String { get }
+    var subtitle: String { get }
+    var date: String { get }
+    var size: CGSize { get }
+    var slideIndexController: SlideIndexController { get }
+}
+
+@MainActor
+public struct WhatIsAnimatableConfiguration: SlideConfiguration {
+
+    public let date = "2025/05/23"
 
     public let title = "Animatableって何者？アニメーションの落とし穴"
     
