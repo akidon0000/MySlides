@@ -8,26 +8,44 @@ import SlideKit
 
 @main
 struct AkidonSlides: App {
-    @State private var selectedPresentation: PresentationType?
+    @State private var selectedPresentation: SlideType?
 
     var body: some Scene {
         WindowGroup {
             if let presentation = selectedPresentation {
                 PresentationContentView(presentation: presentation)
+                    .background(.white)
+                    .foregroundColor(.black)
             } else {
-                PresentationSelectorView(selectedPresentation: $selectedPresentation)
+                // ホーム画面
+                VStack(spacing: 0) {
+                    Text("AkidonSlides")
+                        .font(.largeTitle)
+                        .fontWeight(.bold)
+                        .padding()
+
+                    List(SlideType.allCases) { presentation in
+                        Button(action: {
+                            selectedPresentation = presentation
+                        }) {
+                            Text(presentation.title)
+                                .font(.body)
+                                .padding(.vertical, 8)
+                        }
+                        .buttonStyle(.plain)
+                    }
+                }
+                .frame(minWidth: 500, minHeight: 300)
             }
         }
     }
 }
 
 struct PresentationContentView: View {
-    let presentation: PresentationType
+    let presentation: SlideType
 
     var presentationContentView: some View {
         SlideRouterView(slideIndexController: presentation.slideConfiguration.controller)
-            .background(.white)
-            .foregroundColor(.black)
     }
 
     var body: some View {
