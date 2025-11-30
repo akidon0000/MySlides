@@ -6,7 +6,7 @@
 
 import SwiftUI
 import SlideKit
-import No1AnimatableSlides
+import WhatIsAnimatableSlides
 
 @MainActor
 struct SlideConfiguration {
