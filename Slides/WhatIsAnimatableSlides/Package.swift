@@ -27,9 +27,9 @@ let package = Package(
             dependencies: [
                 .product(name: "SlideKit", package: "SlideKit"),
                 .product(name: "TemplateSlides", package: "TemplateSlides")
+            ],
+            resources: [
+                .process("Resources")
             ]),
-        .testTarget(
-            name: "WhatIsAnimatableSlidesTests",
-            dependencies: ["WhatIsAnimatableSlides"]),
     ]
 )
