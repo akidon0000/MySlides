@@ -31,7 +31,7 @@ struct PresentationContentView: View {
     }
 
     var body: some View {
-        PresentationView(slideSize: presentation.slideConfiguration.size) {
+        PresentationView(slideSize: presentation.slideConfiguration.size.size) {
             presentationContentView
         }
     }
