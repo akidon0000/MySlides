@@ -19,8 +19,8 @@ let package = Package(
             targets: ["WhatIsAnimatableSlides"]),
     ],
     dependencies: [
-        // SlideKitへの依存を追加
-        .package(url: "https://github.com/mtj0928/SlideKit", from: "0.4.0")
+        .package(url: "https://github.com/mtj0928/SlideKit", from: "0.4.0"),
+        .package(path: "../TemplateSlide")
     ],
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.
@@ -32,7 +32,8 @@ let package = Package(
             name: "WhatIsAnimatableSlides",
             dependencies: [
                 "WhatIsAnimatableCore",
-                .product(name: "SlideKit", package: "SlideKit")
+                .product(name: "SlideKit", package: "SlideKit"),
+                .product(name: "TemplateSlide", package: "TemplateSlide")
             ]),
         .testTarget(
             name: "WhatIsAnimatableTests",

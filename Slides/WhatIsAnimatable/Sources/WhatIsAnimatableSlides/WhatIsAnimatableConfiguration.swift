@@ -7,7 +7,7 @@
 
 import SwiftUI
 import SlideKit
-import SlideTemplate
+import TemplateSlide
 
 @MainActor
 public struct WhatIsAnimatableConfiguration {
