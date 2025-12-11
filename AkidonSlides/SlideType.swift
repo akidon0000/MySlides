@@ -7,11 +7,14 @@
 
 import SwiftUI
 import SlideKit
+import TemplateSlides
 import WhatIsAnimatableSlides
+import Reviewing2025
 
 enum SlideType: String, CaseIterable, Identifiable {
     case whatIsAnimatable
     case swiftData
+    case reviewing2025
 
     var id: String { rawValue }
 
@@ -22,6 +25,8 @@ enum SlideType: String, CaseIterable, Identifiable {
             return WhatIsAnimatableConfiguration()
         case .swiftData:
             return WhatIsAnimatableConfiguration() // TODO: SwiftData用のconfigurationを作成
+        case .reviewing2025:
+            return Reviewing2025Configuration()
         }
     }
 
