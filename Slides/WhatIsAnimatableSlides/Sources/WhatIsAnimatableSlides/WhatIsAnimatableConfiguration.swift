@@ -9,16 +9,6 @@ import SwiftUI
 import SlideKit
 import TemplateSlides
 
-// スライド設定のプロトコル
-@MainActor
-public protocol SlideConfiguration {
-    var title: String { get }
-    var subtitle: String { get }
-    var date: String { get }
-    var size: CGSize { get }
-    var slideIndexController: SlideIndexController { get }
-}
-
 @MainActor
 public struct WhatIsAnimatableConfiguration: SlideConfiguration {
 

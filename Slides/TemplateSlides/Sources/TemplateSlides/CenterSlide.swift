@@ -9,22 +9,22 @@ import SwiftUI
 import SlideKit
 
 @Slide
-struct CenterSlide<Title> where Title: View {
+public struct CenterSlide<Title> where Title: View {
 
     let title: () -> Title
 
-    init(_ text: String) where Title == Text{
+    public init(_ text: String) where Title == Text{
         self.title = {
             Text(text)
                 .bold()
         }
     }
 
-    init(_ title: @escaping () -> Title) {
+    public init(_ title: @escaping () -> Title) {
         self.title = title
     }
 
-    var body: some View {
+    public var body: some View {
         title()
             .font(.system(size: 100))
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
